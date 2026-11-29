@@ -48,7 +48,10 @@
     <img id="img-progress" src="value_images/sanctum.png" height="128pt"/>
 </div>
 <h2>Twój Archetyp: <span class="weight-300" id="ideology-label"></span></h2>
-<p id="ideology-desc" style="text-align: center; max-width: 750px; margin: 10px auto 30px auto; font-size: 1.15em;"></p>
+<p id="ideology-desc" style="text-align: center; max-width: 750px; margin: 10px auto 25px auto; font-size: 1.15em;"></p>
+<p id="retry-notice" style="display: none; text-align: center; max-width: 750px; margin: 15px auto 25px auto; padding: 15px; background-color: #ffebee; border: 2px solid #c62828; color: #b71c1c; border-radius: 6px; font-weight: bold;">
+    Jeśli przy Twoim wyniku pojawił się dopisek „Spróbuj jeszcze raz!”, postać, którą tworzysz, prawdopodobnie nie wpisuje się w realia bretońskiego społeczeństwa i konwencję tego LARP-a. Spróbuj przemyśleć inną koncepcję. Jeśli jednak bardzo zależy Ci na wybranych cechach, skontaktuj się indywidualnie z organizatorami.
+</p>
 <p>To Twój sugerowany archetyp postaci wyliczony na podstawie Twoich odpowiedzi.</p>
 <p>Pamiętaj, że możesz zapisać powyższy obrazek (przytrzymując palec / prawy przycisk myszy) lub po prostu kliknąć przycisk poniżej, aby jednym kliknięciem wysłać swoje wyniki prosto do Mistrzów Gry!</p>
 <hr/>
@@ -131,6 +134,10 @@
     document.getElementById("ideology-label").innerHTML = ideology
     document.getElementById("ideology-desc").innerHTML = ideologyDesc
 
+    if (ideology.includes("Spróbuj jeszcze raz!")) {
+        document.getElementById("retry-notice").style.display = "block";
+    }
+
     document.getElementById("send-results-btn").onclick = function() {
         var formBaseUrl = "https://docs.google.com/forms/d/e/1FAIpQLScdzgu6I7JngeUSOcuGYNipzjc82EfppzB30aO8ll7y9HMaAA/viewform?usp=pp_url";
         var resultText = "Archetyp: " + ideology + 
@@ -188,44 +195,4 @@
         ctx.fillStyle="#00897b"
         ctx.fillRect(682-5.6*wealth, 184, 5.6*wealth-2, 72)
         ctx.fillStyle="#ff9800"
-        ctx.fillRect(120, 304, 5.6*might-2, 72)
-        ctx.fillStyle="#03a9f4"
-        ctx.fillRect(682-5.6*peace, 304, 5.6*peace-2, 72)
-        ctx.fillStyle="#ffeb3b"
-        ctx.fillRect(120, 424, 5.6*liberty-2, 72)
-        ctx.fillStyle="#3f51b5"
-        ctx.fillRect(682-5.6*authority, 424, 5.6*authority-2, 72)
-        ctx.fillStyle="#8bc34a"
-        ctx.fillRect(120, 544, 5.6*tradition-2, 72)
-        ctx.fillStyle="#9c27b0"
-        ctx.fillRect(682-5.6*progress, 544, 5.6*progress-2, 72)
-        ctx.fillStyle="#222222"
-        ctx.font="700 80px Montserrat"
-        ctx.textAlign="left"
-        ctx.fillText("8chlopvalues", 20, 90)
-        ctx.font="40px Montserrat"
-        ctx.fillText(ideology, 20, 140)
-
-        ctx.textAlign="left"
-        if (equality  > 30) {ctx.fillText(equality + "%", 130, 237.5)}
-        if (might     > 30) {ctx.fillText(might + "%", 130, 357.5)}
-        if (liberty   > 30) {ctx.fillText(liberty + "%", 130, 477.5)}
-        if (tradition > 30) {ctx.fillText(tradition + "%", 130, 597.5)}
-        ctx.textAlign="right"
-        if (wealth    > 30) {ctx.fillText(wealth + "%", 670, 237.5)}
-        if (peace     > 30) {ctx.fillText(peace + "%", 670, 357.5)}
-        if (authority > 30) {ctx.fillText(authority + "%", 670, 477.5)}
-        if (progress  > 30) {ctx.fillText(progress + "%", 670, 597.5)}
-
-        ctx.font="300 25px Montserrat"
-        ctx.fillText("Larp Złoty Dwór", 780, 60)
-        ctx.textAlign="center"
-        ctx.fillText("Oś Wykształcenia", 400, 175)
-        ctx.fillText("Oś Walki", 400, 295)
-        ctx.fillText("Oś Obycia", 400, 415)
-        ctx.fillText("Oś Podejścia", 400, 535)
-
-        document.getElementById("banner").src = c.toDataURL();
-    }
-    </script>
-</body>
+        ctx.fillRect(120, 304, 5.6*might-2, 7
