@@ -79,4 +79,83 @@ ideologies = [
     {
         "name": "Zwykły chłop",
         "desc": "Jesteś prawdziwą solą bretońskiej ziemi – prostym rolnikiem, który nie szuka guza, nie czyta ksiąg i nie pcha się na salony. Po ciężkim dniu w polu marzysz tylko o spokoju, misce strawy i kuflu piwa w karczmie.",
-        "stats": {
+        "stats": { "econ": 30, "dipl": 70, "govt": 30, "scty": 30 }
+    },
+    {
+        "name": "Bogobojny kmieć",
+        "desc": "Świat wokół jest mroczny i pełen zagrożeń, dlatego twoją jedyną tarczą są codzienne modlitwy i dawne zabobony. Żyjesz skromnie na swojej wsi, nisko kłaniając się losowi i omijając wszelkie bójki szerokim łukiem.",
+        "stats": { "econ": 30, "dipl": 70, "govt": 30, "scty": 70 }
+    },
+
+    // GRUPA 5: Mierni
+    {
+        "name": "Doświadczony chłop",
+        "desc": "Przeszło przez ciebie niejedno, więc potrafisz zachować zdrowy umiar w każdej dziedzinie życia. Ani z ciebie wielki uczony, ani bezmyślny zabijaka – po prostu twardo stąpasz po ziemi i wiesz, jak przetrwać.",
+        "stats": { "econ": 50, "dipl": 50, "govt": 50, "scty": 50 }
+    },
+
+    // OŚ 1: WYKSZTAŁCENIE (Jednowymiarowe)
+    {
+        "name": "Bezrobotny pisarczyk",
+        "desc": "Wyróżniasz się ponadprzeciętną wiedzą i znajomością liter, ale w pozostałych kwestiach niczym nie odbiegasz od reszty wsi. Masz głowę pełną mądrości, lecz w brutalnym świecie Bretonii wciąż szukasz dla siebie odpowiedniego zajęcia.",
+        "stats": { "econ": 80, "dipl": 50, "govt": 50, "scty": 50 }
+    },
+    {
+        "name": "Lokalny głupek",
+        "desc": "Czytanie i liczenie to dla ciebie czarna magia, a świat kończy się tam, gdzie ostatnie zabudowania twojej wioski. W pozostałych sprawach płyniesz z prądem jak cała gromada, nie zaprzątając sobie głowy zbędnym myśleniem.",
+        "stats": { "econ": 20, "dipl": 50, "govt": 50, "scty": 50 }
+    },
+
+    // OŚ 2: WALKA (Jednowymiarowe)
+    {
+        "name": "Zajęcze serce",
+        "desc": "Na sam widok wyciągniętej broni albo rozlanej krwi miękną ci kolana i natychmiast szukasz drogi ucieczki. Poza panicznym strachem przed walką jesteś jednak całkiem przeciętnym i rozsądnym mieszkańcem tych ziem.",
+        "stats": { "econ": 50, "dipl": 80, "govt": 50, "scty": 50 }
+    },
+    {
+        "name": "Lokalny zabijaka",
+        "desc": "Ręce aż cię świerzbią do bitki i nie potrzebujesz wielkiego powodu, by rzucić się w wir bójki. Poza smykałką do zadawania ciosów nie wyróżniasz się ani wielką wiarą, ani wiedzą, ani dworskim obyciem.",
+        "stats": { "econ": 50, "dipl": 20, "govt": 50, "scty": 50 }
+    },
+
+    // OŚ 3: OBYCIE (Jednowymiarowe)
+    {
+        "name": "Zamkowy cwaniak",
+        "desc": "Zwykły z ciebie chłop, ale doskonale czujesz dworskie klimaty i wiesz, komu się kłaniać, by wyjść na swoje. Reszta życiowych spraw jest ci dość obojętna, dopóki możesz ogrzać się w blasku pańskiego zamku.",
+        "stats": { "econ": 50, "dipl": 50, "govt": 80, "scty": 50 }
+    },
+    {
+        "name": "Sól ziemi",
+        "desc": "Jesteś zatwardziałym wieśniakiem z dziada pradziada, który z głęboką nieufnością patrzy na wszystko, co zamkowe i obce. Twoim całym światem jest rodzinna gromada, a w pozostałych kwestiach zachowujesz stoicki spokój.",
+        "stats": { "econ": 50, "dipl": 50, "govt": 20, "scty": 50 }
+    },
+
+    // OŚ 4: PODEJŚCIE DO ŻYCIA (Jednowymiarowe)
+    {
+        "name": "Gorliwie wierzący",
+        "desc": "Nie musisz być ani uczonym, ani wojownikiem, bo to codzienna modlitwa i wola bóstw wyznaczają rytm twojego życia. We wszystkim innym zachowujesz umiar, skupiając się głównie na zbawieniu własnej duszy.",
+        "stats": { "econ": 50, "dipl": 50, "govt": 50, "scty": 80 }
+    },
+    {
+        "name": "Karczemny hulaka",
+        "desc": "Życie chłopa jest krótkie i parszywe, więc wyciskasz z niego ile się da przy kuflu, śpiewie i tańcu. Kapliczki omijasz szerokim łukiem, a w pozostałych sprawach nie zawracasz sobie głowy skrajnościami.",
+        "stats": { "econ": 50, "dipl": 50, "govt": 50, "scty": 20 }
+    },
+
+    // DODATKOWE EKSTREMA / ZABAWNE ODCHYŁY
+    {
+        "name": "Zbieracz łajna",
+        "desc": "Nie grzeszysz rozumem i za wszelką cenę unikasz walki, ale doskonale znasz każdy zakamarek zamkowych stajni. Jesteś urodzonym parobkiem od najczarniejszej roboty, który bez narzekania babrze się w pańskim błocie.",
+        "stats": { "econ": 10, "dipl": 90, "govt": 70, "scty": 50 }
+    },
+    {
+        "name": "Na granicy prawa",
+        "desc": "Gardzisz zamkowym porządkiem, nie ufasz obcym i zamiast słów wolisz używać siły lub leśnych kryjówek. Lawirujesz między życiem kłusownika a zwykłego rozbójnika, codziennie igrając ze stryczkiem.",
+        "stats": { "econ": 20, "dipl": 30, "govt": 10, "scty": 30 }
+    },
+    {
+        "name": "Panna Graala (Spróbuj jeszcze raz!)",
+        "desc": "Absolutna wiedza, dworska perfekcja, głęboka mistyka i całkowity pacyfizm sprawiły, że rozbiłeś chłopski barometr. Pomyliłeś ankiety, bo w tym błocie nie ma miejsca dla wybrańców Pani Jeziora – spróbuj jeszcze raz!",
+        "stats": { "econ": 100, "dipl": 100, "govt": 100, "scty": 100 }
+    }
+];
