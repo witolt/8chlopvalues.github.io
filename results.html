@@ -48,6 +48,7 @@
     <img id="img-progress" src="value_images/sanctum.png" height="128pt"/>
 </div>
 <h2>Twój Archetyp: <span class="weight-300" id="ideology-label"></span></h2>
+<p id="ideology-desc" style="text-align: center; max-width: 750px; margin: 10px auto 30px auto; font-size: 1.15em;"></p>
 <p>To Twój sugerowany archetyp postaci wyliczony na podstawie Twoich odpowiedzi.</p>
 <p>Pamiętaj, że możesz zapisać powyższy obrazek (przytrzymując palec / prawy przycisk myszy) lub po prostu kliknąć przycisk poniżej, aby jednym kliknięciem wysłać swoje wyniki prosto do Mistrzów Gry!</p>
 <hr/>
@@ -113,6 +114,7 @@
     document.getElementById("society-label").innerHTML = setLabel(progress, sctyArray)
 
     ideology = ""
+    ideologyDesc = ""
     ideodist = Infinity
     for (var i = 0; i < ideologies.length; i++) {
         dist = 0
@@ -122,10 +124,12 @@
         dist += Math.pow(Math.abs(ideologies[i].stats.scty - progress), 1.73856063)
         if (dist < ideodist) {
             ideology = ideologies[i].name
+            ideologyDesc = ideologies[i].desc
             ideodist = dist
         }
     }
     document.getElementById("ideology-label").innerHTML = ideology
+    document.getElementById("ideology-desc").innerHTML = ideologyDesc
 
     document.getElementById("send-results-btn").onclick = function() {
         var formBaseUrl = "https://docs.google.com/forms/d/e/1FAIpQLScdzgu6I7JngeUSOcuGYNipzjc82EfppzB30aO8ll7y9HMaAA/viewform?usp=pp_url";
@@ -133,7 +137,7 @@
                          " | Kształcony: " + equality + "%" +
                          " | Walczący: " + might + "%" +
                          " | Zamkowy: " + liberty + "%" +
-                         " | Rubarum: " + tradition + "%"; // <--- Tu był błąd! Zmieniono progress na tradition
+                         " | Rubarum: " + tradition + "%";
         
         var encodedResult = encodeURIComponent(resultText);
         var finalUrl = formBaseUrl + "&entry.321737451=" + encodedResult;
@@ -213,7 +217,7 @@
         if (authority > 30) {ctx.fillText(authority + "%", 670, 477.5)}
         if (progress  > 30) {ctx.fillText(progress + "%", 670, 597.5)}
 
-       ctx.font="300 25px Montserrat"
+        ctx.font="300 25px Montserrat"
         ctx.fillText("Larp Złoty Dwór", 780, 60)
         ctx.textAlign="center"
         ctx.fillText("Oś Wykształcenia", 400, 175)
